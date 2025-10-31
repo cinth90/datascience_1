@@ -1,0 +1,28 @@
+Proyecto Final
+Consigna
+
+Crearás un notebook que complemente el trabajo realizado en los siguientes apartados:
+i) elegir un método de feature selection para reducir la dimensionalidad del dataset,
+
+ii) elegir un algoritmo de regresión o clasificación para entrenar con los datos elegidos,
+
+iii) cálculo de métricas básicas para validar el modelo
+
+iv) generar conclusiones con base en los resultados obtenidos.
+
+
+Aspectos a incluir
+
+El código debe estar hecho en un notebook y debe estar probado.
+
+Toda la entrega debe estar en su GitHub (notebook y base de datos).
+
+Formato
+
+Entregar un archivo con formato .ipynb. Debe tener el nombre “ProyectoParteIII+Apellido.ipynb”
+
+Sugerencias
+
+Preparar el código y probar los resultados con subconjuntos del conjunto original.
+
+Video explicativo
